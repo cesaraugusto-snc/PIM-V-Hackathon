@@ -1,0 +1,15 @@
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\bin\Debug\net10.0\Hackathon2026.exe
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\bin\Debug\net10.0\Hackathon2026.deps.json
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\bin\Debug\net10.0\Hackathon2026.runtimeconfig.json
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\bin\Debug\net10.0\Hackathon2026.dll
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\bin\Debug\net10.0\Hackathon2026.pdb
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.AssemblyInfoInputs.cache
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.AssemblyInfo.cs
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.csproj.CoreCompileInputs.cache
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.sourcelink.json
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.dll
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\refint\Hackathon2026.dll
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.pdb
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\Hackathon2026.genruntimeconfig.cache
+C:\Users\Guilherme\OneDrive\Documents\PIM-V-Hackathon\PIM-V-Hackathon\src\Hackathon2026\obj\Debug\net10.0\ref\Hackathon2026.dll
